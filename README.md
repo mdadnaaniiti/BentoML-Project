@@ -1,18 +1,3 @@
 # Iris Classification API using BentoML
 
-## Overview
-
-This project demonstrates how to deploy a machine learning model using **BentoML**. 
-A classification model is trained on the Iris dataset and packaged as a production-ready API service using BentoML.
-
-The project covers the complete ML deployment workflow:
-
-- Model training
-- Model saving using BentoML Model Store
-- API service creation
-- Bento packaging
-- Local model serving
-
----
-
-## Project Structure
+Developed a production-ready Machine Learning API for Iris flower classification using BentoML. Trained a classification model on the Iris dataset and packaged it into a scalable REST API for model serving.
